@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10",
+  "lastUpdated": "2026-12-11",
   "source": "공공데이터포털 (data.go.kr)",
   "educationNews": [
     {
@@ -607,6 +607,19 @@
       "link": "https://www.yongin.go.kr/tour",
       "emoji": "✨",
       "tag": "문화행사"
+    },
+    {
+      "id": 20261203,
+      "name": "2026 용인 윈터 페스티벌 & 크리스마스 마켓",
+      "category": "행사",
+      "startDate": "2026-12-18",
+      "endDate": "2026-12-25",
+      "location": "용인미르스타디움 야외광장",
+      "target": "용인시민 및 경기도민 누구나",
+      "summary": "대형 크리스마스 트리 점등, 플리마켓, 야외 버스킹 공연과 함께하는 연말 문화 축제",
+      "link": "https://www.yongin.go.kr",
+      "emoji": "🎄",
+      "tag": "축제"
     }
   ],
   "benefits": [
