@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11",
+  "lastUpdated": "2026-12-12",
   "source": "공공데이터포털 (data.go.kr)",
   "educationNews": [
     {
@@ -1599,6 +1599,19 @@
       "target": "공고일(2026.11.18.) 기준 용인시에 주민등록을 둔 대학 재학생 및 휴학생",
       "summary": "겨울방학 기간 행정업무 경험과 진로 탐색 기회를 제공하는 청년 행정인턴 선발",
       "link": "https://www.yongin.go.kr",
+      "emoji": "💼",
+      "tag": "청년"
+    },
+    {
+      "id": 20261202,
+      "name": "2027년 겨울방학 대학생 행정체험연수 참여자 모집",
+      "category": "일자리",
+      "startDate": "2026-12-14",
+      "endDate": "2026-12-22",
+      "location": "용인시청, 구청, 사업소 및 산하기관",
+      "target": "공고일 기준 용인시에 주민등록이 되어 있는 대학교 재·휴학생",
+      "summary": "방학 기간 동안 시정 업무 경험과 생활임금 기준 급여를 제공하는 청년 행정체험 연수생 모집",
+      "link": "https://www.yongin.go.kr/job/index.do",
       "emoji": "💼",
       "tag": "청년"
     }
